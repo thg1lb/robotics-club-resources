@@ -39,6 +39,7 @@ The club was open to students aged 11-18, and the aim was to introduce these stu
 - Instructables (Lesson inspiration and documentation resources): https://www.instructables.com/circuits/projects
 - Onshape ('Getting Started' documentation PDF): https://learn.onshape.com/
 - Arduino: https://www.arduino.cc/education/
+- [BotsTest](https://botstest.com/) ([tabletop robot-arm project guide](https://botstest.com/roadmaps/learn/first-tabletop-arm/)): apply workspace, calibration, and pick-and-place concepts in a simulator or with an educational arm.
 
 Any other resources within the lessons can be found in the speaker notes on the slides.
 Please note that some websites may be blocked on some school networks.
